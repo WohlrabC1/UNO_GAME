@@ -8,7 +8,7 @@
 * Deals 7 cards to the user and computer with a button to draw more cards. Allows each player to take their turn while implementing basic uno rules and presents a message to teh screen with the name of whomever wins.
 
 ### Starting Screen
-![App screenshot](res/start_screen.png)
+![App screenshot](res/images/start_screen.png)
 
 
 
